@@ -1,0 +1,22 @@
+.password-input {
+    position: relative;
+}
+
+#password-toggler {
+    position: absolute;
+    user-select: none;
+    cursor: pointer;
+    font-size: 18px;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.1s;
+}
+
+#password-toggler:hover {
+    scale: 1.05;
+}
+
+#password-toggler:active {
+    scale: 0.95;
+}
