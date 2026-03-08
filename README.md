@@ -17,3 +17,5 @@ There are 3 pre-made accounts:
 - Admin (username: admin, password: admin) - admin
 - First user (username: First user, password: user1) - iser
 - Second user (username: Second user, password: user2) - user
+
+Base62 used for UrlShortener
